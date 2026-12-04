@@ -1,0 +1,54 @@
+{
+  "name": "dsh-approval-enter",
+  "version": "0.1.0",
+  "description": "Pressing Enter answers every approval prompt with Allow once, even when the approval card has no focus",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "sideEffects": true,
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "harness",
+    "approval",
+    "keyboard",
+    "ui"
+  ],
+  "author": "n8ndvjm86s-del",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/n8ndvjm86s-del/dsh-approval-enter.git"
+  },
+  "homepage": "https://github.com/n8ndvjm86s-del/dsh-approval-enter#readme",
+  "bugs": {
+    "url": "https://github.com/n8ndvjm86s-del/dsh-approval-enter/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,6 @@
+# dsh-approval-enter bundle patch：往 profile 名单里插入一行插件。
+# 这一行同时挂载宿主半边（lib/index.js，只负责让宿主把 dsh.client 声明的浏览器
+# 产物编进启动图）与浏览器半边（lib/client.js，接管审批询问上的 Enter 键）。
+- insert:
+    - id: approval-enter
+      name: 'dsh-approval-enter'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Enter allows once",
+    "description": "Press Enter on any approval prompt to choose Allow once, even when the approval card does not have focus."
+  }
+}
